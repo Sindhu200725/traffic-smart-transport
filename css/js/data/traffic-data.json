@@ -1,0 +1,42 @@
+{
+    "timestamp": "2025-04-16T08:30:00Z",
+    "sensors": [
+        {
+            "id": 1024,
+            "location": "Downtown District",
+            "density": 67,
+            "averageSpeed": 24,
+            "status": "active",
+            "lastUpdate": "2025-04-16T08:28:00Z"
+        },
+        {
+            "id": 1025,
+            "location": "Highway 101",
+            "density": 42,
+            "averageSpeed": 68,
+            "status": "active",
+            "lastUpdate": "2025-04-16T08:29:00Z"
+        },
+        {
+            "id": 1026,
+            "location": "Business District",
+            "density": 81,
+            "averageSpeed": 12,
+            "status": "active",
+            "lastUpdate": "2025-04-16T08:30:00Z"
+        },
+        {
+            "id": 1027,
+            "location": "Residential Zone A",
+            "density": 23,
+            "averageSpeed": 45,
+            "status": "active",
+            "lastUpdate": "2025-04-16T08:27:00Z"
+        }
+    ],
+    "summary": {
+        "averageCongestion": 53.25,
+        "totalActiveSensors": 124,
+        "peakHour": "5:00 PM - 7:00 PM"
+    }
+}

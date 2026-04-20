@@ -1,0 +1,143 @@
+@media (max-width: 1200px) {
+    .hero-content h1 {
+        font-size: 2.8rem;
+    }
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .hero {
+        gap: 2rem;
+    }
+    .hero-content h1 {
+        font-size: 2.3rem;
+    }
+    .charts-row {
+        grid-template-columns: 1fr;
+    }
+    .chart-container.large {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 0.8rem 5%;
+    }
+    .nav-links, .nav-actions {
+        display: none;
+    }
+    .mobile-menu-btn {
+        display: block;
+    }
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 2rem 5%;
+    }
+    .hero-buttons {
+        justify-content: center;
+    }
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    .features h2 {
+        font-size: 1.8rem;
+    }
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-main {
+        padding: 1rem;
+    }
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    .dashboard-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .profile-container {
+        padding: 0;
+    }
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+    .settings-container {
+        grid-template-columns: 1fr;
+    }
+    .settings-sidebar {
+        border-right: none;
+        border-bottom: 1px solid #ede9fe;
+    }
+    .settings-tab {
+        justify-content: center;
+    }
+    .admin-table {
+        display: block;
+        overflow-x: auto;
+    }
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    .stat-banner {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    .solutions-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    .social-icons {
+        justify-content: center;
+    }
+    .auth-card {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+    .btn {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+    .stat-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .report-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    .report-actions {
+        justify-content: center;
+    }
+    .alert-item {
+        flex-wrap: wrap;
+    }
+    .alert-time {
+        margin-left: 0;
+        width: 100%;
+        text-align: left;
+        padding-left: 2rem;
+    }
+    .page-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .theme-options {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

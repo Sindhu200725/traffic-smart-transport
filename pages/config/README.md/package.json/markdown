@@ -1,0 +1,59 @@
+# README.md
+
+# Traffic Smart Transport 🚦💜
+
+## Smart Urban Mobility Platform
+
+A complete web application for traffic management and smart transportation with a beautiful purple and white theme.
+
+## Features
+
+- **User Authentication** - Login, Signup, Password Recovery
+- **User Dashboard** - Real-time traffic stats, charts, alerts
+- **Admin Panel** - User management, report moderation, traffic data monitoring
+- **Public Pages** - Problem, Statistics, Solutions, Technology, About, Contact
+- **Responsive Design** - Works on desktop, tablet, and mobile
+- **Interactive Charts** - Traffic congestion trends and analytics
+- **Purple & White Theme** - Modern, clean, professional design
+
+## Project Structure# Image Setup Instructions for TrafficSmart
+
+## Quick Setup (5 minutes)
+
+### Option 1: Use Free Stock Photos
+1. Go to **Unsplash.com** or **Pexels.com**
+2. Search and download:
+   - "city traffic" → save as `traffic.jpg`
+   - "smart city technology" → save as `smartcity.jpg`
+   - "public bus transportation" → save as `bus.jpg`
+   - "city smog pollution" → save as `pollution.jpg`
+3. Place all files in `/images/` folder
+
+### Option 2: Use Direct URLs (No download)
+Update the `src` attributes in HTML files to use:
+- `https://images.pexels.com/photos/210182/pexels-photo-210182.jpeg?w=1200`
+- `https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=1200`
+
+### Option 3: Automatic Placeholders
+The app includes fallback placeholders. No action needed - purple gradient backgrounds will appear.
+
+## Google Images Search Terms
+- "modern traffic management system"
+- "smart city infrastructure"
+- "electric bus urban transport"
+- "traffic congestion aerial view"
+
+## Image Requirements
+- Format: JPG or PNG
+- Size: 800-1200px width
+- Aspect ratio: 16:9 or 4:3
+- Max file size: 2MB per image
+
+## Troubleshooting
+If images don't appear:
+1. Check file names match exactly
+2. Verify images are in `/images/` folder
+3. Clear browser cache
+4. Check browser console for 404 errors
+
+The purple and white theme will still look great with or without images!
